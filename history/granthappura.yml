@@ -1,7 +1,7 @@
 url: https://gpura.org/api/items?per_page=1
 status: down
-code: 403
-responseTime: 27
-lastUpdated: 2027-01-01T03:22:29.307Z
+code: 404
+responseTime: 1513
+lastUpdated: 2027-01-02T02:59:17.340Z
 startTime: 2026-05-22T05:10:19.527Z
 generator: Upptime <https://github.com/upptime/upptime>
